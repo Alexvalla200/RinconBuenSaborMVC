@@ -2,11 +2,11 @@
   <div class="pagina-menu">
     <nav class="barra-nav">
       <NuxtLink to="/" class="nav-link">
-        Ingresar Platos
-      </NuxtLink>
-      <NuxtLink to="/generar-menu" class="nav-link nav-link--activo">
-        Generar Menús
-      </NuxtLink>
+    Ingresar Platos
+  </NuxtLink>
+  <NuxtLink to="/generar-menu" class="nav-link nav-link--activo">
+    Generar Menús
+  </NuxtLink>
     </nav>
 
     <div class="tarjeta-generador">

@@ -1,13 +1,20 @@
 <template>
   <div style="padding: 2rem; font-family: sans-serif; max-width: 850px; margin: auto;">
-    <nav style="display: flex; gap: 0.75rem; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e5e7eb;">
-      <NuxtLink to="/" style="text-decoration: none; padding: 0.5rem 1rem; border-radius: 8px; background: #2563eb; color: #ffffff; font-weight: 600;">
-        Ingresar Platos
-      </NuxtLink>
-      <NuxtLink to="/generar-menu" style="text-decoration: none; padding: 0.5rem 1rem; border-radius: 8px; background: #f3f4f6; color: #1f2937; font-weight: 600;">
-        Generar Menús
-      </NuxtLink>
-    </nav>
+    
+    <nav style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e5e7eb;">
+  <NuxtLink
+    to="/"
+    style="text-decoration: none; padding: 0.5rem 1rem; border-radius: 8px; background: #2563eb; color: #ffffff; font-weight: 600;"
+  >
+    Ingresar Platos
+  </NuxtLink>
+  <NuxtLink
+    to="/generar-menu"
+    style="text-decoration: none; padding: 0.5rem 1rem; border-radius: 8px; background: #f3f4f6; color: #1f2937; font-weight: 600;"
+  >
+    Generar Menús
+  </NuxtLink>
+</nav>
 
     <h2>{{ editandoId ? 'Editar Plato' : 'Ingresar Nuevo Plato' }}</h2>
 
