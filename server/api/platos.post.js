@@ -24,7 +24,7 @@ export default defineEventHandler(async (event) => {
     if (dup.rows.length > 0) {
       throw createError({
         statusCode: 409,
-        statusMessage: '🚨 Error BD: Plato duplicado para esta proteína.'
+        statusMessage: 'Error BD: Plato duplicado para esta proteína.'
       })
     }
 
@@ -39,12 +39,12 @@ export default defineEventHandler(async (event) => {
       success: true,
       plato: inserted.rows[0]
     }
-  } catch (error: any) {
+  } catch (error) {
     if (error.statusCode) throw error
     if (error.code === '23505') {
       throw createError({
         statusCode: 409,
-        statusMessage: '🚨 Error BD: Plato duplicado para esta proteína.'
+        statusMessage: 'Error BD: Plato duplicado para esta proteína.'
       })
     }
     throw createError({

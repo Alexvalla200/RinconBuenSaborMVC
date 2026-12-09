@@ -24,7 +24,7 @@ export default defineEventHandler(async () => {
       success: true,
       platos: result.rows
     }
-  } catch (error: any) {
+  } catch (error) {
     throw createError({
       statusCode: 500,
       statusMessage: `Error al consultar platos: ${error.message || error}`
