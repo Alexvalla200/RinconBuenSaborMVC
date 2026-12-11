@@ -4,7 +4,6 @@ Sistema web desarrollado con **Nuxt**, **Nitro** (Server Routes en JavaScript pu
 
 ## Enlaces del Proyecto
 
-* **Repositorio Git:** [https://github.com/Alexvalla200/RinconBuenSaborMVC.git](https://github.com/Alexvalla200/RinconBuenSaborMVC.git)
 * **Deploy en Vercel:** [https://rinconbuensabor.vercel.app](https://rinconbuensabor.vercel.app)
 
 ## Arquitectura y Enfoque Técnico
